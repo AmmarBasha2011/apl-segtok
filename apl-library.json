@@ -1,0 +1,20 @@
+{
+  "name": "segtok",
+  "package": "segtok",
+  "version": "1.0.0",
+  "title": "مكتبة segtok — مكتبة segtok للغة APL للغة APL",
+  "description": "مكتبة segtok للغة APL. كلمات عربية للغة APL تلف حزمة segtok.",
+  "entry": "segtok_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "segtok"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "segtok"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-segtok"
+}
