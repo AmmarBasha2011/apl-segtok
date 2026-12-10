@@ -3,7 +3,7 @@
  "package": "segtok",
  "version": "1.0.0",
  "title": "مكتبة segtok للغة APL",
- "description": "مكتبة segtok للغة APL. كلمات عربية للغة APL تلف حزمة segtok.",
+ "description": "تقطيع النصوص إلى جمل وكلمات بأسماء عربية: القواعد والتطبيع.",
  "entry": "segtok_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
